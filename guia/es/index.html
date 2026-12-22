@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estructura INEMA en los negocios — la IA en el trabajo del día a día</title>
-<meta name="description" content="La misma estructura de IA de INEMA aplicada a siete negocios: comercio, escuela, agricultura, ingeniería, consultoría, inmobiliaria y contabilidad. Descubre qué cambia, qué sigue en tus manos y por dónde empezar. El caso de comercio se probó de principio a fin.">
-<meta property="og:title" content="Estructura INEMA en los negocios: la IA en el trabajo del día a día">
-<meta property="og:description" content="Siete negocios, una estructura. El caso de comercio ya se probó. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/exb-negocios/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/exb-negocios/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/exb-negocios/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/exb-negocios/guia/es/">
+<title>Estructura ARCKHÉ AI en los negocios — la IA en el trabajo del día a día</title>
+<meta name="description" content="La misma estructura de IA de ARCKHÉ AI aplicada a siete negocios: comercio, escuela, agricultura, ingeniería, consultoría, inmobiliaria y contabilidad. Descubre qué cambia, qué sigue en tus manos y por dónde empezar. El caso de comercio se probó de principio a fin.">
+<meta property="og:title" content="Estructura ARCKHÉ AI en los negocios: la IA en el trabajo del día a día">
+<meta property="og:description" content="Siete negocios, una estructura. El caso de comercio ya se probó. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -331,11 +332,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🏪 Estructura INEMA en los negocios</a>
+    <a class="logo" href="#top">🏪 Estructura ARCKHÉ AI en los negocios</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-negocios" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#mudancas">Qué cambia</a><a href="#jeitos">Los negocios</a><a href="#importantes">Temas clave</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -344,12 +343,12 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">Estructura INEMA</span> <span class="esp">en los negocios: la IA en el trabajo diario</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">La estructura de INEMA.</span> <span class="l">Ahora en tu negocio.</span> <span class="l"><em>Tienes la última palabra.</em></span></span>
+<span class="marcao"><span class="nm">Estructura ARCKHÉ AI</span> <span class="esp">en los negocios: la IA en el trabajo diario</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">La estructura de ARCKHÉ AI.</span> <span class="l">Ahora en tu negocio.</span> <span class="l"><em>Tienes la última palabra.</em></span></span>
 </h1>
 <p class="lead">Conectar la IA directamente a WhatsApp, al sistema de la tienda o a los datos de tus clientes puede causar problemas. Puedes terminar con ofertas que comprometen a la tienda, filtraciones de datos personales o informes sin un responsable. Aquí aplicamos la misma estructura a siete tipos de negocio. En cada uno verás qué prepara la IA y qué queda en tus manos. El caso de Comercio se probó de principio a fin.</p>
 </div>
-<figure class="f2"><img alt="Banner de Estructura INEMA en los negocios: la IA en tu negocio, fuera del contenido" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Banner de Estructura ARCKHÉ AI en los negocios: la IA en tu negocio, fuera del contenido" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
@@ -368,17 +367,17 @@
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">En una frase</p>
-<p class="frase"><strong>Quieres usar la IA en el trabajo diario de tu negocio, más allá de las publicaciones en redes.</strong> La <a href="https://inematds.github.io/exb-pub/guia/es/" target="_blank" rel="noopener">guía de la Estructura INEMA</a> muestra cómo funciona con un ejemplo de producción de videos. Esta página aplica la misma estructura a siete negocios e incluye:</p>
+<p class="frase"><strong>Quieres usar la IA en el trabajo diario de tu negocio, más allá de las publicaciones en redes.</strong> La <a href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/es/" target="_blank" rel="noopener">guía de la Estructura ARCKHÉ AI</a> muestra cómo funciona con un ejemplo de producción de videos. Esta página aplica la misma estructura a siete negocios e incluye:</p>
 <ul class="tres-j">
 <li>las cinco cosas que cambian de un negocio a otro y lo que se mantiene;</li>
 <li>una ficha por negocio que explica de dónde salen los datos, qué prepara la IA, quién aprueba y qué reserva la ley al profesional;</li>
 <li>una prueba completa en el comercio, desde el archivo de la caja hasta el borrador del pedido.</li>
 </ul>
-<p class="mut">INEMA solo midió la estructura en la producción de contenido. Por eso, cada ficha indica si la estructura se probó en ese negocio o si sigue siendo una propuesta. Para usarla, necesitas Claude Code o Codex, agentes de IA que trabajan en tu computadora con la suscripción que ya pagas. Se abren en una ventana de texto llamada terminal. Ahí escribes la instrucción con tus propias palabras y lees la respuesta, sin programar.</p>
+<p class="mut">ARCKHÉ AI solo midió la estructura en la producción de contenido. Por eso, cada ficha indica si la estructura se probó en ese negocio o si sigue siendo una propuesta. Para usarla, necesitas Claude Code o Codex, agentes de IA que trabajan en tu computadora con la suscripción que ya pagas. Se abren en una ventana de texto llamada terminal. Ahí escribes la instrucción con tus propias palabras y lees la respuesta, sin programar.</p>
 </div>
 
 <div class="lamina-box" id="mudancas">
-<p class="lamina">INEMA · Qué cambia · 01 / 06</p>
+<p class="lamina">ARCKHÉ AI · Qué cambia · 01 / 06</p>
 <h2>Cinco cosas cambian. La estructura se mantiene.</h2>
 <p class="sub">Las reglas, la receta (skill), el revisor, tu aprobación y el registro de fallas son los mismos en cualquier negocio. Para cada negocio, solo tienes que responder cinco preguntas.</p>
 <ol class="cinco">
@@ -415,7 +414,7 @@
 <figure class="largo topo-sec"><img alt="Banner con seis tarjetas sobre cómo se organizan los negocios" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">Cómo funciona</p>
-<p class="lamina">INEMA · Un pedido en el comercio · 02 / 06</p>
+<p class="lamina">ARCKHÉ AI · Un pedido en el comercio · 02 / 06</p>
 <h2>El recorrido de un pedido, de la caja al proveedor</h2>
 <p class="sub">La prueba se hizo con Mercadinho Exemplo, una tienda ficticia con 26 productos y 5 proveedores inventados. Todas las cifras son ficticias.</p>
 <div class="passos">
@@ -545,7 +544,7 @@
 </div>
 </article>
 </div>
-<p class="lamina lamina-tab">INEMA · Las siete fichas</p>
+<p class="lamina lamina-tab">ARCKHÉ AI · Las siete fichas</p>
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th>Negocio</th><th>Primera etapa (la IA prepara)</th><th>Quién aprueba</th><th>A cargo del profesional</th><th>Estado</th></tr></thead>
@@ -560,7 +559,7 @@
 </tbody>
 </table>
 </div>
-<p class="lamina lamina-tab2">INEMA · Los mismos pasos en los otros seis negocios</p>
+<p class="lamina lamina-tab2">ARCKHÉ AI · Los mismos pasos en los otros seis negocios</p>
 <div class="caminhos">
 <article class="cam"><h3>Escuela</h3><ol><li><b>Se usan</b> el calendario y la plantilla del comunicado</li><li><b>La IA prepara</b> el comunicado y una versión corta para la app</li><li><b>El revisor verifica</b> la fecha, el grupo y el horario con el calendario</li><li><b>Aprueba</b> la coordinación, que envía el comunicado por el canal de la escuela</li></ol></article>
 <article class="cam"><h3>Agricultura</h3><ol><li><b>Se usa</b> la hoja de cálculo con datos de lluvia, aplicaciones e insumos</li><li><b>La IA prepara</b> un informe de una página por parcela e indica qué datos faltan</li><li><b>El revisor verifica</b> cada número con la hoja de cálculo</li><li><b>Aprueba</b> el productor. Solo el agrónomo puede dar recomendaciones</li></ol></article>
@@ -569,7 +568,7 @@
 <article class="cam"><h3>Inmobiliaria</h3><ol><li><b>Se usan</b> la hoja de cálculo de personas interesadas (con un código en lugar del nombre) y la de inmuebles</li><li><b>La IA prepara</b> el mensaje con tres inmuebles y los recordatorios de seguimiento</li><li><b>El revisor verifica</b> que cada inmueble exista y que el precio y la dirección coincidan</li><li><b>Aprueba</b> el agente inmobiliario, que pega y envía el mensaje</li></ol></article>
 <article class="cam"><h3>Contabilidad</h3><ol><li><b>Se usa</b> solo la lista de documentos recibidos (tipo, mes y cantidad), sin montos</li><li><b>La IA prepara</b> la lista de documentos faltantes por cliente y el correo para solicitarlos</li><li><b>El revisor verifica</b> directamente en la carpeta qué documentos faltan</li><li><b>Aprueba</b> el contador, que envía el correo y se encarga de los montos</li></ol></article>
 </div>
-<p class="mut">Todavía falta que un profesional del sector lea cada ficha. Todas lo indican. La ficha completa, con las doce preguntas, está en la <a href="https://github.com/inematds/exb-negocios/blob/main/VISAO.md" target="_blank" rel="noopener">visión del proyecto</a> (en portugués).</p>
+<p class="mut">Todavía falta que un profesional del sector lea cada ficha. Todas lo indican. La ficha completa, con las doce preguntas, está en la <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios/blob/main/VISAO.md" target="_blank" rel="noopener">visión del proyecto</a> (en portugués).</p>
 </div></section>
 
 <section id="importantes"><div class="wrap">
@@ -641,7 +640,7 @@
 <div class="bloco">
 <h3>Lo que esta página no promete</h3>
 <ul class="lista">
-<li><div><strong>Resultados en tu negocio.</strong><span>El INEMA evaluó la estructura solo con contenido. Comercio se probó con datos ficticios.</span></div></li>
+<li><div><strong>Resultados en tu negocio.</strong><span>El ARCKHÉ AI evaluó la estructura solo con contenido. Comercio se probó con datos ficticios.</span></div></li>
 <li><div><strong>Que los datos se queden en tu computadora.</strong><span>Cuando usas Claude Code o Codex, lo que lee la IA sale de tu computadora.</span></div></li>
 <li><div><strong>Reemplazar a los profesionales.</strong><span>El contador, el ingeniero, el agrónomo, el agente inmobiliario y el equipo de coordinación siguen tomando decisiones y firmando.</span></div></li>
 <li><div><strong>Conectar la IA con tu sistema, tu banco o WhatsApp.</strong><span>Al principio, le das un archivo a la IA y recibes un borrador.</span></div></li>
@@ -654,7 +653,7 @@
 <p class="kicker">En la práctica</p>
 <h2>Para empezar, pega esta instrucción en tu IA</h2>
 <ol class="tres">
-<li><p>Abre Claude Code o Codex en una carpeta nueva, solo para esto. ¿Es tu primera vez? La guía <a href="https://inematds.github.io/agente-por-pecas-kit/guia/es/" target="_blank" rel="noopener">Agente por piezas</a> te muestra cómo empezar.</p></li>
+<li><p>Abre Claude Code o Codex en una carpeta nueva, solo para esto. ¿Es tu primera vez? La guía <a href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/es/" target="_blank" rel="noopener">Agente por piezas</a> te muestra cómo empezar.</p></li>
 <li><p>Pega la instrucción. La IA te hace hasta cinco preguntas sobre tu negocio y te dice qué ficha se ajusta a tu caso y por dónde empezar.</p></li>
 <li><p>Si primero quieres ver cómo funciona, pídele que ejecute el ejemplo de Comercio con los datos ficticios del kit.</p></li>
 </ol>
@@ -664,13 +663,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee la guía https://inematds.github.io/exb-negocios/guia/es/ y el repositorio https://github.com/inematds/exb-negocios (README, VISAO y PLAYBOOK). Ahí se muestra cómo se aplica la estructura de IA del INEMA a siete negocios. Hay una ficha para cada uno y el ejemplo de Comercio se probó con datos ficticios. Hazme hasta cinco preguntas sobre mi negocio: qué tareas repito cada semana, de dónde vienen los datos (hoja de cálculo, sistema o papel), quién da la aprobación y si hay datos de clientes. Luego dime, con palabras sencillas, cuál de las siete fichas se parece más a mi caso, cómo empiezo (te lo pido aquí, con un archivo exportado y un borrador) y qué tareas quedan a mi cargo o al de un profesional del sector. No instales ni cambies nada hasta que te dé permiso. No leas archivos con datos de clientes ni le envíes nada a nadie. Cuando te dé permiso, ejecuta el ejemplo de Comercio del repositorio y muéstrame el borrador y el resultado de la revisión.</pre>
+<pre id="pedidoTxt">Lee la guía https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/es/ y el repositorio https://github.com/linnoff88-dev/arckhe-exb-negocios (README, VISAO y PLAYBOOK). Ahí se muestra cómo se aplica la estructura de IA del ARCKHÉ AI a siete negocios. Hay una ficha para cada uno y el ejemplo de Comercio se probó con datos ficticios. Hazme hasta cinco preguntas sobre mi negocio: qué tareas repito cada semana, de dónde vienen los datos (hoja de cálculo, sistema o papel), quién da la aprobación y si hay datos de clientes. Luego dime, con palabras sencillas, cuál de las siete fichas se parece más a mi caso, cómo empiezo (te lo pido aquí, con un archivo exportado y un borrador) y qué tareas quedan a mi cargo o al de un profesional del sector. No instales ni cambies nada hasta que te dé permiso. No leas archivos con datos de clientes ni le envíes nada a nadie. Cuando te dé permiso, ejecuta el ejemplo de Comercio del repositorio y muéstrame el borrador y el resultado de la revisión.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entender cómo funciona, sin instalar nada?</h3><p class="mut">Con esta página basta. La ficha completa de cada negocio está en la <a href="https://github.com/inematds/exb-negocios/blob/main/VISAO.md" target="_blank" rel="noopener">visión del proyecto</a> (en portugués).</p></div>
-<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay instalador. El kit y el ejemplo de Comercio están en el repositorio <a href="https://github.com/inematds/exb-negocios" target="_blank" rel="noopener">github.com/inematds/exb-negocios</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y las pruebas están en el <a href="https://github.com/inematds/exb-negocios/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar el ejemplo de Comercio desde cero, consulta la <a href="https://github.com/inematds/exb-negocios/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres entender cómo funciona, sin instalar nada?</h3><p class="mut">Con esta página basta. La ficha completa de cada negocio está en la <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios/blob/main/VISAO.md" target="_blank" rel="noopener">visión del proyecto</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay instalador. El kit y el ejemplo de Comercio están en el repositorio <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-exb-negocios</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y las pruebas están en el <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar el ejemplo de Comercio desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -686,7 +685,7 @@
 
 <section id="prova"><div class="wrap">
 <p class="kicker">Medido</p>
-<p class="lamina">INEMA · La prueba del Comercio</p>
+<p class="lamina">ARCKHÉ AI · La prueba del Comercio</p>
 <h2>Qué se probó el 21 de diciembre de 2026 y qué quedó sin probar</h2>
 <div class="numeros">
 <div class="numero"><b>2</b><span>agentes, Claude Code y Codex, siguieron los mismos pasos y llegaron al mismo resultado.</span></div>
@@ -706,25 +705,25 @@
 <details><summary>¿Necesito saber programar?</summary><p>No. Exportas la hoja de cálculo, das la instrucción y lees el borrador. La IA ejecuta los programas del kit y siempre te pide permiso. Ayuda saber abrir una carpeta.</p></details>
 <details><summary>Mi negocio no está entre los siete. ¿Qué hago?</summary><p>Las cinco preguntas sirven para cualquier negocio: de dónde vienen los datos, qué prepara la IA, adónde va el resultado, quién lo aprueba y qué tareas reserva la ley a un profesional. La instrucción de la página le indica a la IA que busque la ficha más parecida y la adapte.</p></details>
 <details><summary>¿Por qué no conectar la IA directamente a mi sistema?</summary><p>Porque la IA tendría acceso a tu contraseña y podría hacer cambios. Al principio, le das un archivo y recibes un borrador. Cuando eso funcione sin que tengas que supervisarlo, puedes avanzar un paso a la vez.</p></details>
-<details><summary>¿En qué se diferencia de la guía de la Estructura INEMA?</summary><p>La <a href="https://inematds.github.io/exb-pub/guia/es/" target="_blank" rel="noopener">guía de la Estructura INEMA</a> muestra la estructura completa con la producción de videos como ejemplo. Esta guía muestra la misma estructura aplicada a siete negocios.</p></details>
+<details><summary>¿En qué se diferencia de la guía de la Estructura ARCKHÉ AI?</summary><p>La <a href="https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/es/" target="_blank" rel="noopener">guía de la Estructura ARCKHÉ AI</a> muestra la estructura completa con la producción de videos como ejemplo. Esta guía muestra la misma estructura aplicada a siete negocios.</p></details>
 <details><summary>¿Las fichas cuentan con la aprobación de contadores, ingenieros o agrónomos?</summary><p>Todavía no. En cada ficha aparece «Validación profesional: no». Lleva la ficha de tu sector a un profesional antes de usarla con datos reales.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué tarea de tu negocio repites cada semana?</h2>
-<p>La guía y el kit de la Estructura INEMA en los negocios están disponibles gratis en inema.club, directamente en internet.</p>
+<p>La guía y el kit de la Estructura ARCKHÉ AI en los negocios están disponibles gratis en arckhe, directamente en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="#mudancas">Qué cambia</a><a href="https://github.com/inematds/exb-negocios/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/exb-negocios" target="_blank" rel="noopener">El repositorio en GitHub</a></p>
+<p class="tresv"><a href="#mudancas">Qué cambia</a><a href="https://github.com/linnoff88-dev/arckhe-exb-negocios/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/linnoff88-dev/arckhe-exb-negocios" target="_blank" rel="noopener">El repositorio en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Estructura INEMA en los negocios · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/exb-negocios" target="_blank" rel="noopener">GitHub</a>
+    <span>Estructura ARCKHÉ AI en los negocios · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-negocios" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-exb-negocios" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

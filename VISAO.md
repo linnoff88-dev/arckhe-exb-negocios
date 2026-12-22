@@ -1,7 +1,7 @@
-# exb-negocios — a Estrutura INEMA aplicada a outros negócios (VISÃO v0.4)
+# exb-negocios — a Estrutura ARCKHÉ AI aplicada a outros negócios (VISÃO v0.4)
 
-> **O que é medido e o que é proposto.** O INEMA mediu a estrutura só na produção de conteúdo (exb-pub, 20/12/2026). Este projeto é **aplicação proposta**. Cada item leva um selo:
-> - **MEDIDO**: rodou no INEMA, com data (só conteúdo);
+> **O que é medido e o que é proposto.** O ARCKHÉ AI mediu a estrutura só na produção de conteúdo (exb-pub, 20/12/2026). Este projeto é **aplicação proposta**. Cada item leva um selo:
+> - **MEDIDO**: rodou no ARCKHÉ AI, com data (só conteúdo);
 > - **TESTADO (dados fictícios)**: o kit rodou de ponta a ponta com dados inventados;
 > - **PROPOSTO**: desenho, ainda sem teste.
 >
@@ -19,7 +19,7 @@ A estrutura é a mesma: regras, receita (skill), revisor independente, portão d
 4. **quem aprova** (o dono, o corretor, a coordenação, o engenheiro responsável);
 5. **o que a lei reserva ao profissional** (CRC, CREA/ART, receituário agronômico, CRECI, CDC, LGPD).
 
-O INEMA mediu isso só em conteúdo. Aqui está o desenho para sete negócios, e um deles (Comércio) será testado com dados fictícios.
+O ARCKHÉ AI mediu isso só em conteúdo. Aqui está o desenho para sete negócios, e um deles (Comércio) será testado com dados fictícios.
 
 ## 2. O que muda nas 8 regras
 
@@ -195,7 +195,7 @@ Ordem: do mais fácil de começar ao mais delicado. Em todas as fichas, no AL3, 
 
 ## 6. O que não prometemos
 
-- Não prometemos resultado em negócio que o INEMA não opera.
+- Não prometemos resultado em negócio que o ARCKHÉ AI não opera.
 - Não substituímos contador, engenheiro, agrônomo, corretor nem a coordenação.
 - Não dizemos que o dado fica na sua máquina: com Claude Code ou Codex, ele sai.
 - Não ligamos a IA ao seu ERP, banco, WhatsApp ou certificado digital no AL3.
@@ -212,7 +212,7 @@ Ordem: do mais fácil de começar ao mais delicado. Em todas as fichas, no AL3, 
 1. 🧠 Nei aprova esta visão (v0.4).
 2. 🤖 Construir o kit do Comércio + CSV fictício e testar com Claude Code e Codex → selo TESTADO.
 3. 🤖 PLAYBOOK.md a partir do que rodou.
-4. ⚙️/🤖 Guia PT (skill `projetos-landing-guia`) → EN/ES pelo `inema-traduz`.
+4. ⚙️/🤖 Guia PT (skill `projetos-landing-guia`) → EN/ES pelo `arckhe-traduz`.
 5. 🤖 Revisão independente da página.
 6. 🧠 Leitura por profissionais do setor: não trava a publicação; é o que troca o selo de cada ficha para "validado: sim".
-7. 🧠 Publicar: repo `inematds/exb-negocios` + Pages + card no portal, com link a partir do exb-pub.
+7. 🧠 Publicar: repo `linnoff88-dev/exb-negocios` + Pages + card no portal, com link a partir do exb-pub.

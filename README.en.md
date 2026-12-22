@@ -1,31 +1,31 @@
-# The INEMA framework for business — AI in everyday work
+# The ARCKHÉ AI framework for business — AI in everyday work
 
-[![The INEMA framework for business](guia/assets/banner-en.jpg)](https://inematds.github.io/exb-negocios/guia/en/)
+[![The ARCKHÉ AI framework for business](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-[exb-pub](https://inematds.github.io/exb-pub/guia/) shows the AI framework INEMA uses every day, with content production as an example. This project applies the same framework to seven sectors: retail, education, agriculture, engineering, consulting, real estate, and accounting. Each has a worksheet that explains where the data comes from, what AI prepares, who approves it, and what remains the professional’s responsibility. Retail comes with a kit tested end to end using fictional data. All you need is Claude Code or Codex through your subscription and a file exported from your system.
+[exb-pub](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/) shows the AI framework ARCKHÉ AI uses every day, with content production as an example. This project applies the same framework to seven sectors: retail, education, agriculture, engineering, consulting, real estate, and accounting. Each has a worksheet that explains where the data comes from, what AI prepares, who approves it, and what remains the professional’s responsibility. Retail comes with a kit tested end to end using fictional data. All you need is Claude Code or Codex through your subscription and a file exported from your system.
 
-**What was measured and what is proposed.** INEMA measured the framework only in content production. Here, Retail is **TESTED with fictional data** (21/12/2026). The other six worksheets are **PROPOSED**. None of the seven has been validated by an industry professional yet.
+**What was measured and what is proposed.** ARCKHÉ AI measured the framework only in content production. Here, Retail is **TESTED with fictional data** (21/12/2026). The other six worksheets are **PROPOSED**. None of the seven has been validated by an industry professional yet.
 
 **Prompt to paste into your AI (Claude Code or Codex):**
 
-> Read the guide at https://inematds.github.io/exb-negocios/guia/en/ and the repository at https://github.com/inematds/exb-negocios (README, VISAO, and PLAYBOOK).
+> Read the guide at https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/ and the repository at https://github.com/linnoff88-dev/arckhe-exb-negocios (README, VISAO, and PLAYBOOK).
 > Ask me up to five questions about my business: what I do every week, where the data comes from (spreadsheet, system, or paper), who approves the work, and whether customer data is involved.
 > Then tell me which of the seven worksheets best matches my situation, what my initial AL3 scope is (terminal + exported file + draft), and what remains my responsibility or that of an industry professional.
 > Wait for my approval before installing or changing anything. Avoid reading files containing customer data or sending anything to anyone.
 
 ## 📖 User guide
 
-Full guide at **https://inematds.github.io/exb-negocios/guia/en/**
+Full guide at **https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/**
 
 ## The three views
 
 | View | Where | What it covers |
 |---|---|---|
-| **Roadmap** (understand) | [the guide](https://inematds.github.io/exb-negocios/guia/en/) and [VISAO.md](VISAO.md) (in Portuguese) | the case for five changes, what changes across the 8 rules, the seven worksheets, and where to start |
+| **Roadmap** (understand) | [the guide](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/) and [VISAO.md](VISAO.md) (in Portuguese) | the case for five changes, what changes across the 8 rules, the seven worksheets, and where to start |
 | **Playbook** (build from scratch) | [PLAYBOOK.en.md](PLAYBOOK.en.md) | from an empty folder to the Retail replenishment report, with a reviewer and a weekly routine |
 | **Kit** (ready-to-use components) | this repository | `kit/` (worksheets, rules, pseudonymization) and `segmentos/comercio/` (the tested case) |
 
@@ -41,7 +41,7 @@ Full guide at **https://inematds.github.io/exb-negocios/guia/en/**
 | 6 | Real estate | draft reply to a lead whose name is replaced with a code | PROPOSED |
 | 7 | Accounting | list of missing documents without reading monetary amounts | PROPOSED |
 
-**Where can I download it?** Get it directly from the repository at https://github.com/inematds/exb-negocios. No installer is required.
+**Where can I download it?** Get it directly from the repository at https://github.com/linnoff88-dev/arckhe-exb-negocios. No installer is required.
 
 ---
 
@@ -50,7 +50,7 @@ Full guide at **https://inematds.github.io/exb-negocios/guia/en/**
 Tested on Ubuntu 24.04 with Python 3.12, Claude Code 2.1.353, and Codex CLI 0.179.0 on 21/12/2026. Requires only Python, with no additional dependencies.
 
 ```bash
-git clone https://github.com/inematds/exb-negocios.git && cd exb-negocios
+git clone https://github.com/linnoff88-dev/arckhe-exb-negocios.git && cd exb-negocios
 python3 -m unittest discover -s tests          # 19 testes
 python3 -m kit fichas                          # as 7 fichas
 python3 -m kit fichas --segmento comercio      # uma ficha, com os 12 campos
@@ -101,7 +101,7 @@ Legend: 🧠 session with Nei · ⚙️ script · 🤖 agent (`claude -p`, Codex
 | 4 | Test the skill with both agents and verify the safeguard | commands in [TESTES.md](TESTES.md) (in Portuguese) | 🤖 |
 | 5 | Define the guide’s focus, create the images, write the content, assemble the page, and translate it | `~/projetos/output/exb-negocios-guia/` + `novo-guia.py exb-negocios --monta` / `--idiomas` | ⚙️ + 🤖 |
 | 6 | Check against the standard and review | `pronto-para-revisar.py ~/projetos/exb-negocios` + independent reviewer | ⚙️ + 🤖 |
-| 7 | Publish | commit + push. Pages serves `https://inematds.github.io/exb-negocios/guia/en/`. Update the portal using the `atualiza-portal` skill. | 🧠 |
+| 7 | Publish | commit + push. Pages serves `https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/`. Update the portal using the `atualiza-portal` skill. | 🧠 |
 | 8 | Videos (lives1, lives3, lives11, 16:9 + Shorts) | batch script `~/projetos/output/ev-exb-negocios/rodar.sh` | ⚙️ + 🤖 |
 
 ## License

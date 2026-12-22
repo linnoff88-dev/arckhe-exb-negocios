@@ -1,31 +1,31 @@
-# Estrutura INEMA nos negócios — a IA no trabalho de todo dia
+# Estrutura ARCKHÉ AI nos negócios — a IA no trabalho de todo dia
 
-[![Estrutura INEMA nos negócios](guia/assets/banner.jpg)](https://inematds.github.io/exb-negocios/guia/)
+[![Estrutura ARCKHÉ AI nos negócios](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O [exb-pub](https://inematds.github.io/exb-pub/guia/) mostra a estrutura de IA que o INEMA usa todo dia, com a produção de conteúdo como exemplo. Este projeto leva a mesma estrutura para sete negócios: comércio, escola, agricultura, engenharia, consultoria, imobiliária e contabilidade. Para cada um, uma ficha diz de onde vem o dado, o que a IA prepara, quem aprova e o que fica reservado ao profissional. O Comércio vem com um kit testado de ponta a ponta, com dados fictícios. Para usar, basta o Claude Code ou o Codex da sua assinatura e um arquivo exportado do seu sistema.
+O [exb-pub](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/) mostra a estrutura de IA que o ARCKHÉ AI usa todo dia, com a produção de conteúdo como exemplo. Este projeto leva a mesma estrutura para sete negócios: comércio, escola, agricultura, engenharia, consultoria, imobiliária e contabilidade. Para cada um, uma ficha diz de onde vem o dado, o que a IA prepara, quem aprova e o que fica reservado ao profissional. O Comércio vem com um kit testado de ponta a ponta, com dados fictícios. Para usar, basta o Claude Code ou o Codex da sua assinatura e um arquivo exportado do seu sistema.
 
-**O que é medido e o que é proposto.** O INEMA mediu a estrutura só em conteúdo. Aqui, o Comércio está **TESTADO com dados fictícios** (21/12/2026). As outras seis fichas estão **PROPOSTAS**. Nenhuma foi validada por um profissional do setor ainda.
+**O que é medido e o que é proposto.** O ARCKHÉ AI mediu a estrutura só em conteúdo. Aqui, o Comércio está **TESTADO com dados fictícios** (21/12/2026). As outras seis fichas estão **PROPOSTAS**. Nenhuma foi validada por um profissional do setor ainda.
 
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
-> Leia o guia https://inematds.github.io/exb-negocios/guia/ e o repositório https://github.com/inematds/exb-negocios (README, VISAO e PLAYBOOK).
+> Leia o guia https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/ e o repositório https://github.com/linnoff88-dev/arckhe-exb-negocios (README, VISAO e PLAYBOOK).
 > Me faça até cinco perguntas sobre o meu negócio: o que eu repito toda semana, de onde vêm os dados (planilha, sistema, papel), quem aprova e se há dado de cliente.
 > Depois diga qual das sete fichas é a mais parecida com o meu caso, qual é o meu recorte no AL3 (terminal + arquivo exportado + rascunho) e o que fica reservado a mim ou ao profissional do setor.
 > Não instale nem mude nada antes do meu sim, não leia arquivo com dado de cliente e não envie nada a ninguém.
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/exb-negocios/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/**
 
 ## As três visões
 
 | Visão | Onde | O que traz |
 |---|---|---|
-| **Roadmap** (entender) | [o guia](https://inematds.github.io/exb-negocios/guia/) e a [VISAO.md](VISAO.md) | a tese das cinco mudanças, o que muda nas 8 regras, as sete fichas, por onde começar |
+| **Roadmap** (entender) | [o guia](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/) e a [VISAO.md](VISAO.md) | a tese das cinco mudanças, o que muda nas 8 regras, as sete fichas, por onde começar |
 | **Playbook** (construir do zero) | [PLAYBOOK.md](PLAYBOOK.md) | da pasta vazia ao relatório de reposição do Comércio, com revisor e rotina semanal |
 | **Kit** (as peças prontas) | este repositório | `kit/` (fichas, regras, pseudonimização) e `segmentos/comercio/` (o caso testado) |
 
@@ -41,7 +41,7 @@ Guia completo: **https://inematds.github.io/exb-negocios/guia/**
 | 6 | Imobiliária | rascunho do retorno ao lead, com nome trocado por código | PROPOSTO |
 | 7 | Contabilidade | lista de documentos que faltam, sem ler valores | PROPOSTO |
 
-**Onde baixar?** Não há instalador: é este repositório, https://github.com/inematds/exb-negocios.
+**Onde baixar?** Não há instalador: é este repositório, https://github.com/linnoff88-dev/arckhe-exb-negocios.
 
 ---
 
@@ -50,7 +50,7 @@ Guia completo: **https://inematds.github.io/exb-negocios/guia/**
 Testado em Ubuntu 24.04, Python 3.12, Claude Code 2.1.353 e Codex CLI 0.179.0, em 21/12/2026. Só Python, sem dependências.
 
 ```bash
-git clone https://github.com/inematds/exb-negocios.git && cd exb-negocios
+git clone https://github.com/linnoff88-dev/arckhe-exb-negocios.git && cd exb-negocios
 python3 -m unittest discover -s tests          # 19 testes
 python3 -m kit fichas                          # as 7 fichas
 python3 -m kit fichas --segmento comercio      # uma ficha, com os 12 campos
@@ -101,7 +101,7 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script · 🤖 agente (`claude -p`, Co
 | 4 | Testar a skill com os dois agentes e a trava | comandos de [TESTES.md](TESTES.md) | 🤖 |
 | 5 | Guia: foco, imagens, corpo, montagem e tradução | `~/projetos/output/exb-negocios-guia/` + `novo-guia.py exb-negocios --monta` / `--idiomas` | ⚙️ + 🤖 |
 | 6 | Conferir o padrão e revisar | `pronto-para-revisar.py ~/projetos/exb-negocios` + revisor independente | ⚙️ + 🤖 |
-| 7 | Publicar | commit + push; Pages serve `https://inematds.github.io/exb-negocios/guia/`; portal pela skill `atualiza-portal` | 🧠 |
+| 7 | Publicar | commit + push; Pages serve `https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/`; portal pela skill `atualiza-portal` | 🧠 |
 | 8 | Vídeos (lives1, lives3, lives11, 16:9 + Shorts) | lote `~/projetos/output/ev-exb-negocios/rodar.sh` | ⚙️ + 🤖 |
 
 ## Licença

@@ -1,8 +1,8 @@
 # Playbook — a reposição do Comércio, da pasta vazia ao rascunho de toda segunda-feira
 
-**🇧🇷 Português** · [Guia](https://inematds.github.io/exb-negocios/guia/) · [README](README.md) · [Visão](VISAO.md)
+**🇧🇷 Português** · [Guia](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/) · [README](README.md) · [Visão](VISAO.md)
 
-Este é o "Playbook" das três visões do INEMA. O **Roadmap** (entender) está no [guia](https://inematds.github.io/exb-negocios/guia/). O **Kit** é este repositório. A estrutura de base (regras, skill, trava, registros, ronda) está no [playbook do exb-pub](https://github.com/inematds/exb-pub/blob/main/PLAYBOOK.md). Aqui ela vira um caso de negócio.
+Este é o "Playbook" das três visões do ARCKHÉ AI. O **Roadmap** (entender) está no [guia](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/). O **Kit** é este repositório. A estrutura de base (regras, skill, trava, registros, ronda) está no [playbook do exb-pub](https://github.com/linnoff88-dev/exb-pub/blob/main/PLAYBOOK.md). Aqui ela vira um caso de negócio.
 
 ## 1. O que você vai construir
 
@@ -63,7 +63,7 @@ Defina a pasta uma vez e baixe o kit de referência (de onde os arquivos maiores
 ```bash
 EST=~/meu-comercio
 REF=~/exb-negocios
-git clone https://github.com/inematds/exb-negocios.git "$REF"
+git clone https://github.com/linnoff88-dev/arckhe-exb-negocios.git "$REF"
 mkdir -p "$EST"/{dados,saida,rotinas,.claude/skills/reposicao,.agents/skills} && cd "$EST"
 ```
 

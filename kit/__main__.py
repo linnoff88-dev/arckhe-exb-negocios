@@ -10,14 +10,14 @@ from . import pseudonimiza as P
 RAIZ = Path(__file__).resolve().parent.parent
 COMERCIO = RAIZ / "segmentos" / "comercio"
 
-PEDIDO = """Leia o guia https://inematds.github.io/exb-negocios/guia/ e o repositório https://github.com/inematds/exb-negocios (README, VISAO e PLAYBOOK).
+PEDIDO = """Leia o guia https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/ e o repositório https://github.com/linnoff88-dev/arckhe-exb-negocios (README, VISAO e PLAYBOOK).
 Me faça até cinco perguntas sobre o meu negócio: o que eu repito toda semana, de onde vêm os dados (planilha, sistema, papel), quem aprova e se há dado de cliente.
 Depois diga qual das sete fichas é a mais parecida com o meu caso, qual é o meu recorte no AL3 (terminal + arquivo exportado + rascunho) e o que fica reservado a mim ou ao profissional do setor.
 Não instale nem mude nada antes do meu sim, não leia arquivo com dado de cliente e não envie nada a ninguém."""
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="python3 -m kit", description="exb-negocios: a Estrutura INEMA em 7 negócios")
+    p = argparse.ArgumentParser(prog="python3 -m kit", description="exb-negocios: a Estrutura ARCKHÉ AI em 7 negócios")
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fichas", help="as 7 fichas (ou uma, com --segmento)")
     f.add_argument("--segmento", help="ex.: comercio, escola, agricultura, engenharia, consultoria, imobiliaria, contabilidade")

@@ -1,8 +1,8 @@
 # Playbook — retail restocking, from an empty folder to a draft every Monday
 
-**🇺🇸 English** · [Guide](https://inematds.github.io/exb-negocios/guia/en/) · [README](README.en.md) · [Overview (in Portuguese)](VISAO.md)
+**🇺🇸 English** · [Guide](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/) · [README](README.en.md) · [Overview (in Portuguese)](VISAO.md)
 
-This is the "Playbook" of INEMA's three views. The **Roadmap** (understand) is in the [guide](https://inematds.github.io/exb-negocios/guia/en/). The **Kit** is this repository. The [exb-pub playbook](https://github.com/inematds/exb-pub/blob/main/PLAYBOOK.md) lays out the basic structure (rules, safeguards, skills, logs, and routine checks). Here, you'll apply it to a business use case.
+This is the "Playbook" of ARCKHÉ AI's three views. The **Roadmap** (understand) is in the [guide](https://linnoff88-dev.github.io/arckhe-exb-negocios/guia/en/). The **Kit** is this repository. The [exb-pub playbook](https://github.com/linnoff88-dev/exb-pub/blob/main/PLAYBOOK.md) lays out the basic structure (rules, safeguards, skills, logs, and routine checks). Here, you'll apply it to a business use case.
 
 ## 1. What you'll build
 
@@ -63,7 +63,7 @@ Set the folder once and clone the reference kit, which contains the larger files
 ```bash
 EST=~/meu-comercio
 REF=~/exb-negocios
-git clone https://github.com/inematds/exb-negocios.git "$REF"
+git clone https://github.com/linnoff88-dev/arckhe-exb-negocios.git "$REF"
 mkdir -p "$EST"/{dados,saida,rotinas,.claude/skills/reposicao,.agents/skills} && cd "$EST"
 ```
 
